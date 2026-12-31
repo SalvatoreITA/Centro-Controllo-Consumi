@@ -1,0 +1,89 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Centro Controllo Consumi",
+        "description": "Pick the total house power sensor (W). You add the individual items (appliances, server, AC…) later from Configure.\n\nSalvatore Lentini · DomHouse.it",
+        "data": {
+          "sensore_principale": "House power sensor (W)",
+          "soglia_kwh": "Detail list minimum threshold"
+        },
+        "data_description": {
+          "sensore_principale": "Total house consumption in W (or kW).",
+          "soglia_kwh": "Only items that used more than this today appear in the detail list."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Centro Controllo Consumi is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Centro Controllo Consumi",
+        "description": "Salvatore Lentini · DomHouse.it",
+        "menu_options": {
+          "aggiungi": "Add an item",
+          "aggiungi_multiplo": "Add several items",
+          "modifica": "Edit an item",
+          "rimuovi": "Remove items",
+          "impostazioni": "General settings"
+        }
+      },
+      "aggiungi": {
+        "title": "Add item",
+        "data": {
+          "sensore": "Power sensor (W)",
+          "nome": "Name",
+          "icona": "Icon"
+        },
+        "data_description": {
+          "nome": "Leave empty to use the sensor name."
+        }
+      },
+      "aggiungi_multiplo": {
+        "title": "Add several items",
+        "description": "Names are taken from the sensors; you can change them later with Edit.",
+        "data": {
+          "sensori": "Power sensors (W)"
+        }
+      },
+      "modifica": {
+        "title": "Edit item",
+        "data": {
+          "voce": "Item"
+        }
+      },
+      "modifica_voce": {
+        "title": "Edit {nome}",
+        "description": "Renaming keeps the existing entity_id.",
+        "data": {
+          "sensore": "Power sensor (W)",
+          "nome": "Name",
+          "icona": "Icon"
+        }
+      },
+      "rimuovi": {
+        "title": "Remove items",
+        "data": {
+          "voci": "Items to remove"
+        }
+      },
+      "impostazioni": {
+        "title": "General settings",
+        "data": {
+          "sensore_principale": "House power sensor (W)",
+          "soglia_kwh": "Detail list minimum threshold"
+        }
+      }
+    },
+    "error": {
+      "gia_presente": "This sensor is already used (as an item or as the main sensor).",
+      "principale_in_voci": "This sensor is already an item: remove it from the items first."
+    },
+    "abort": {
+      "nessuna_voce": "No items configured yet."
+    }
+  }
+}

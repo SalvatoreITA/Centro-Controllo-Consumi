@@ -1,0 +1,89 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Centro Controllo Consumi",
+        "description": "Scegli il sensore di potenza totale della casa (W). Le singole voci (elettrodomestici, server, clima…) le aggiungi dopo da Configura.\n\nSalvatore Lentini · DomHouse.it",
+        "data": {
+          "sensore_principale": "Sensore potenza casa (W)",
+          "soglia_kwh": "Soglia minima lista dettaglio"
+        },
+        "data_description": {
+          "sensore_principale": "Consumo totale della casa in W (o kW).",
+          "soglia_kwh": "Nella lista dettaglio compaiono solo le voci che oggi hanno superato questo consumo."
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Centro Controllo Consumi è già configurato."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Centro Controllo Consumi",
+        "description": "Salvatore Lentini · DomHouse.it",
+        "menu_options": {
+          "aggiungi": "Aggiungi una voce",
+          "aggiungi_multiplo": "Aggiungi più voci insieme",
+          "modifica": "Modifica una voce",
+          "rimuovi": "Rimuovi voci",
+          "impostazioni": "Impostazioni generali"
+        }
+      },
+      "aggiungi": {
+        "title": "Aggiungi voce",
+        "data": {
+          "sensore": "Sensore potenza (W)",
+          "nome": "Nome",
+          "icona": "Icona"
+        },
+        "data_description": {
+          "nome": "Se lo lasci vuoto uso il nome del sensore."
+        }
+      },
+      "aggiungi_multiplo": {
+        "title": "Aggiungi più voci",
+        "description": "I nomi vengono presi dai sensori: puoi cambiarli dopo con Modifica.",
+        "data": {
+          "sensori": "Sensori potenza (W)"
+        }
+      },
+      "modifica": {
+        "title": "Modifica voce",
+        "data": {
+          "voce": "Voce"
+        }
+      },
+      "modifica_voce": {
+        "title": "Modifica {nome}",
+        "description": "Se cambi il nome, l'entity_id resta quello di prima.",
+        "data": {
+          "sensore": "Sensore potenza (W)",
+          "nome": "Nome",
+          "icona": "Icona"
+        }
+      },
+      "rimuovi": {
+        "title": "Rimuovi voci",
+        "data": {
+          "voci": "Voci da rimuovere"
+        }
+      },
+      "impostazioni": {
+        "title": "Impostazioni generali",
+        "data": {
+          "sensore_principale": "Sensore potenza casa (W)",
+          "soglia_kwh": "Soglia minima lista dettaglio"
+        }
+      }
+    },
+    "error": {
+      "gia_presente": "Questo sensore è già usato (come voce o come sensore principale).",
+      "principale_in_voci": "Questo sensore è già una voce: rimuovilo prima dalle voci."
+    },
+    "abort": {
+      "nessuna_voce": "Non ci sono ancora voci configurate."
+    }
+  }
+}
