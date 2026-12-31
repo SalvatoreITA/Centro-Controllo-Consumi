@@ -1,13 +1,23 @@
 blueprint:
-  name: "Centro Controllo Consumi - Report Serale"
+  name: Centro Controllo Consumi - Report Serale (DomHouse.it)
   description: >
-    Ogni sera manda una notifica push con tutto quello che è stato consumato oggi,
-    in ordine dal più energivoro al meno, più Altri Consumi e il totale casa.
-    Richiede l'integrazione Centro Controllo Consumi.
+    Ogni sera manda una notifica push con tutto quello che è stato consumato
+    oggi, **dal più energivoro al meno**, con gli Altri Consumi e il totale
+    della casa.
 
-    Salvatore Lentini · DomHouse.it
+    Scegli i telefoni con l'app Home Assistant e, se vuoi, altri servizi notify
+    (es. Telegram). Richiede l'integrazione **Centro Controllo Consumi**.
+
+    ⚙️ **Versione**: 1.1.0
+
+    👨‍💻 **Sviluppatore**: Salvatore Lentini
+
+    🌐 **Sito Web**: [www.domhouse.it](https://domhouse.it)
   domain: automation
+  author: DomHouse.it
   source_url: https://github.com/SalvatoreITA/Centro-Controllo-Consumi/blob/main/blueprints/automation/domhouse/centro_controllo_consumi_report_serale.yaml
+  homeassistant:
+    min_version: 2025.1.0
   input:
     sezione_report:
       name: "Report"
@@ -85,7 +95,7 @@ blueprint:
 mode: single
 max_exceeded: silent
 
-trigger:
+triggers:
   - trigger: time
     at: !input orario
 
@@ -139,11 +149,11 @@ variables:
     {% endif %}
     {{ ns.righe | join('\n') }}
 
-condition:
+conditions:
   - condition: template
     value_template: "{{ servizi_notifica | count > 0 and has_value(sensore) }}"
 
-action:
+actions:
   - repeat:
       for_each: "{{ servizi_notifica }}"
       sequence:
