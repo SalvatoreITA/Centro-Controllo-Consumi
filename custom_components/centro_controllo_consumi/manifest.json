@@ -1,0 +1,12 @@
+{
+  "domain": "centro_controllo_consumi",
+  "name": "Centro Controllo Consumi",
+  "codeowners": ["@SalvatoreITA"],
+  "config_flow": true,
+  "documentation": "https://github.com/SalvatoreITA/Centro-Controllo-Consumi",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/SalvatoreITA/Centro-Controllo-Consumi/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
