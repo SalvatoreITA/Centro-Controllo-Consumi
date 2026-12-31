@@ -100,7 +100,7 @@ Negli attributi del sensore di dettaglio trovi `lista_completa` (testo già pron
 
 ## 🔔 Report serale (blueprint)
 
-[![Importa blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FSalvatoreITA%2FCentro-Controllo-Consumi%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fdomhouse%2Fcentro_controllo_consumi_report_serale.yaml)
+[![Importa blueprint](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FSalvatoreITA%2FCentro-Controllo-Consumi%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fdomhouse%2Fdh_centro_controllo_consumi_report_serale.yaml)
 
 Importa il blueprint e crea un'automazione. Ogni sera ricevi un messaggio così:
 
