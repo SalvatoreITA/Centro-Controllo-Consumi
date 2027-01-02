@@ -84,7 +84,7 @@ blueprint:
               multiple: true
         altri_servizi_push:
           name: "Altri servizi notifica push (Opzionale / Avanzato)"
-          description: "Es. notify.telegram_casa oppure telegram_casa (il prefisso 'notify.' si può omettere)."
+          description: "Es. notify.telegram_casa oppure telegram_casa (il prefisso 'notify.' si può omettere). Per Telegram serve [Telegram Custom Notify](https://github.com/SalvatoreITA/Telegram-Custom)."
           default: []
           selector:
             select:
